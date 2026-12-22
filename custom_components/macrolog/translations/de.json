@@ -1,0 +1,91 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "MacroLog",
+        "description": "Füge den privaten Schlüssel aus MacroLog → Einstellungen → Tracking → Home Assistant ein. Personen mit Zugriff auf diese Instanz können deine synchronisierten Gesundheitsdaten sehen.",
+        "data": {
+          "api_key": "Zugriffsschlüssel"
+        }
+      },
+      "reauth_confirm": {
+        "title": "MacroLog",
+        "description": "Füge den privaten Schlüssel aus MacroLog → Einstellungen → Tracking → Home Assistant ein. Personen mit Zugriff auf diese Instanz können deine synchronisierten Gesundheitsdaten sehen.",
+        "data": {
+          "api_key": "Zugriffsschlüssel"
+        }
+      },
+      "reconfigure": {
+        "title": "MacroLog",
+        "description": "Füge den privaten Schlüssel aus MacroLog → Einstellungen → Tracking → Home Assistant ein. Personen mit Zugriff auf diese Instanz können deine synchronisierten Gesundheitsdaten sehen.",
+        "data": {
+          "api_key": "Zugriffsschlüssel"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Ungültiger oder widerrufener Schlüssel.",
+      "cannot_connect": "MacroLog ist nicht erreichbar. Versuche es später erneut.",
+      "wrong_account": "Verwende einen Schlüssel desselben MacroLog-Kontos."
+    },
+    "abort": {
+      "already_configured": "Dieses Konto ist bereits verbunden.",
+      "reauth_successful": "Zugriff wiederhergestellt.",
+      "reconfigure_successful": "Schlüssel aktualisiert."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "calories": {
+        "name": "Kalorien"
+      },
+      "protein": {
+        "name": "Eiweiß"
+      },
+      "carbs": {
+        "name": "Kohlenhydrate"
+      },
+      "fat": {
+        "name": "Fett"
+      },
+      "water": {
+        "name": "Wasser"
+      },
+      "calories_goal": {
+        "name": "Kalorienziel"
+      },
+      "protein_goal": {
+        "name": "Eiweißziel"
+      },
+      "carbs_goal": {
+        "name": "Kohlenhydratziel"
+      },
+      "fat_goal": {
+        "name": "Fettziel"
+      },
+      "water_goal": {
+        "name": "Wasserziel"
+      },
+      "calories_remaining": {
+        "name": "Verbleibende Kalorien"
+      },
+      "weight": {
+        "name": "Gewicht"
+      },
+      "streak": {
+        "name": "Serie"
+      },
+      "last_meal": {
+        "name": "Letzte Mahlzeit heute"
+      }
+    },
+    "button": {
+      "log_water_250": {
+        "name": "250 ml Wasser eintragen"
+      },
+      "log_water_500": {
+        "name": "500 ml Wasser eintragen"
+      }
+    }
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "MacroLog",
+        "description": "Paste the private key from MacroLog → Settings → Tracking → Home Assistant. Anyone with access to this Home Assistant instance may see your synced health data.",
+        "data": {
+          "api_key": "Access key"
+        }
+      },
+      "reauth_confirm": {
+        "title": "MacroLog",
+        "description": "Paste the private key from MacroLog → Settings → Tracking → Home Assistant. Anyone with access to this Home Assistant instance may see your synced health data.",
+        "data": {
+          "api_key": "Access key"
+        }
+      },
+      "reconfigure": {
+        "title": "MacroLog",
+        "description": "Paste the private key from MacroLog → Settings → Tracking → Home Assistant. Anyone with access to this Home Assistant instance may see your synced health data.",
+        "data": {
+          "api_key": "Access key"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Invalid or revoked key.",
+      "cannot_connect": "Cannot reach MacroLog. Try again later.",
+      "wrong_account": "Use a key from the same MacroLog account."
+    },
+    "abort": {
+      "already_configured": "This account is already connected.",
+      "reauth_successful": "Access restored.",
+      "reconfigure_successful": "Key updated."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "calories": {
+        "name": "Calories"
+      },
+      "protein": {
+        "name": "Protein"
+      },
+      "carbs": {
+        "name": "Carbohydrates"
+      },
+      "fat": {
+        "name": "Fat"
+      },
+      "water": {
+        "name": "Water"
+      },
+      "calories_goal": {
+        "name": "Calorie goal"
+      },
+      "protein_goal": {
+        "name": "Protein goal"
+      },
+      "carbs_goal": {
+        "name": "Carbohydrate goal"
+      },
+      "fat_goal": {
+        "name": "Fat goal"
+      },
+      "water_goal": {
+        "name": "Water goal"
+      },
+      "calories_remaining": {
+        "name": "Calories remaining"
+      },
+      "weight": {
+        "name": "Weight"
+      },
+      "streak": {
+        "name": "Streak"
+      },
+      "last_meal": {
+        "name": "Last meal today"
+      }
+    },
+    "button": {
+      "log_water_250": {
+        "name": "Log 250 mL of water"
+      },
+      "log_water_500": {
+        "name": "Log 500 mL of water"
+      }
+    }
+  }
+}
