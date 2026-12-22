@@ -4,7 +4,7 @@ See your synced MacroLog diary on a Home Assistant dashboard. The integration ch
 
 ## Install
 
-You need Home Assistant 2026.12 or later, HACS, a signed-in MacroLog account with sync enabled, and MacroLog iOS build 43 or later to create a key.
+You need Home Assistant 2026.12 or later, HACS, a signed-in MacroLog account with sync enabled, and MacroLog for Android (build 15 or later) or iOS (build 43 or later) to create a key.
 
 1. [Add the custom repository in HACS](https://my.home-assistant.io/redirect/hacs_repository/?owner=MaxTheTurtle0&repository=ha-macrolog&category=integration). Alternatively, open HACS → ⋮ → Custom repositories, paste `https://github.com/MaxTheTurtle0/ha-macrolog` and choose **Integration**.
 2. Download **MacroLog** in HACS and restart Home Assistant.
